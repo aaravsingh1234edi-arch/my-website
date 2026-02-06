@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tourism Intelligence System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌍 Tourism Visit Tracker</h1>
+
+<!-- TOURIST SECTION -->
+<div class="box">
+  <h2>👤 Tourist Panel</h2>
+
+  <label>Select Place</label>
+  <select id="place">
+    <option value="Hawa Mahal">Hawa Mahal</option>
+    <option value="City Palace">City Palace</option>
+    <option value="Jantar Mantar">Jantar Mantar</option>
+  </select>
+
+  <label>Rating</label>
+  <select id="rating">
+    <option>1</option>
+    <option>2</option>
+    <option>3</option>
+    <option>4</option>
+    <option>5</option>
+  </select>
+
+  <textarea id="feedback" placeholder="Write feedback"></textarea>
+
+  <button onclick="recordVisit()">I Visited</button>
+  <p id="msg"></p>
+</div>
+
+<!-- QR SECTION -->
+<div class="box">
+  <h2>📱 QR Based Crowd Estimation</h2>
+
+  <p>Each tourist scans QR at entry.</p>
+
+  <button onclick="simulateQRScan()">Simulate QR Scan</button>
+
+  <h3>Approximate Crowd:</h3>
+  <p id="crowdCount">0 people</p>
+</div>
+
+<a href="admin.html" class="admin-link">Go to Admin Dashboard</a>
+
+<script src="script.js"></script>
+</body>
+</html>
